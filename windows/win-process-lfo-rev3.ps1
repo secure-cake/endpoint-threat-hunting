@@ -2,8 +2,8 @@
 $timestamp = Get-Date -Format "yyyyMMdd_HHmm"
 
 #Change these to match your desired output directory paths
-$process_input_filename  = "c:\users\administrator.cah3\desktop\servers-processes-$timestamp.csv"
-$process_output_filename = "c:\users\administrator.cah3\desktop\servers-processes-sorted-lfoo-$timestamp.csv"
+$process_input_filename  = "c:\path\to-your-output-files\servers-processes-$timestamp.csv"
+$process_output_filename = "c:\path\to-your-output-files\servers-processes-sorted-lfoo-$timestamp.csv"
 
 #Change "-SearchBase" paraemeters to match your environment, e.g. "ou=servers,dc=yourdomain,dc=local" or comnment out the next line and manually populate $servers target via AD
 $servers = (Get-ADComputer -Filter {Enabled -eq $true} -SearchBase "ou=servers,dc=test,dc=local").Name
